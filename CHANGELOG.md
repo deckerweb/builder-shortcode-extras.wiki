@@ -1,13 +1,23 @@
 # Changelog
 
+## 1.2.1 — 2026-10-09
+
+- **Improved:** Lower frontend overhead: update and catalog runtimes load only when needed; repeated site-modification queries share a request-local cache.
+- **Improved:** Clearer local help, accessible changelog badges and consistent English, informal German and formal German documentation.
+- **Fixed:** Version shortcodes no longer expose arbitrary installation constants; navigation shortcodes cannot invoke arbitrary PHP callbacks from content.
+- **Fixed:** Private content links, dates and comment forms respect access permissions; labels, taxonomy separators and menu formatting are safely handled.
+- **Fixed:** Network administration uses the appropriate permissions and Settings link; batch deinstallation preserves other plugins and shared Library ownership.
+- **Fixed:** Update packages are checked against the offered version, plugin identity and actual WordPress/PHP requirements, including bulk updates.
+- **Misc:** Bundles deckerweb Library 0.8.1 and Updater 2.1.0. Existing shortcode names, attributes, developer filters and optional integrations remain available.
+- **Misc:** Updated bilingual readmes, FAQ, artwork and security reporting. Requirements remain WordPress 6.7+ and PHP 8.0+.
+
 ## 1.2.0 — 2026-10-01
 
 - **New:** Searchable shortcode help with copy buttons and a local generator for copyright, publication date, modification date, post links and embedded content.
 - **New:** Embedded deckerweb Plugin Library 0.2.0 and shared deckerweb GitHub Release Updater v2.
 - **Improved:** Unified wrapper validation, multiple CSS classes, boolean attributes and escaped text boundaries; existing shortcode names, aliases and output filters remain.
 - **Improved:** Native block rendering, builder-specific routing and guarded content embedding with direct/indirect recursion protection.
-- **Improved:** Brand Admin Schemes-style header/footer, local changelog dialog, English/German documentation and German/formal German translations.
-- **Improved:** Three original scalable icon/banner concepts; selected concept A uses the purple background from concept B.
+- **Improved:** Local changelog and documentation, with informal and formal German translations.
 - **Fixed:** Corrected admin registration policy, persistent integration normalization and placeholder integration registration.
 - **Fixed:** Publication dates honor explicit post IDs; slug links resolve correctly; missing IDs and unknown post-count statuses are handled.
 - **Fixed:** Undefined version constants, database version lookup, user/fallback escaping, date labels, link text and tooltip escaping.
@@ -17,7 +27,7 @@
 
 ## 1.1.0 — 2025-03-15
 
-- **Improved:** Restored the plugin to a usable state.
+- **Improved:** Restored shortcode compatibility.
 - **Misc:** Moved distribution away from WordPress.org and removed the old DDWlib recommendation installer.
 - **Misc:** Removed the custom translation loader; retained packaged translations.
 
